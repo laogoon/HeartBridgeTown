@@ -1,0 +1,60 @@
+{
+  "emotions": [
+    {
+      "key": "happy",
+      "label": "開心",
+      "stage": 1,
+      "focusFeature": "mouth",
+      "hintText": "再看看他的嘴巴，嘴角是不是往上揚、眼睛也彎彎的？"
+    },
+    {
+      "key": "sad",
+      "label": "難過",
+      "stage": 1,
+      "focusFeature": "eyebrows",
+      "hintText": "再看看他的眉毛和嘴角，眉毛是不是垂下來了？"
+    },
+    {
+      "key": "angry",
+      "label": "生氣",
+      "stage": 1,
+      "focusFeature": "eyebrows",
+      "hintText": "再看看他的眉毛，是不是皺起來、嘴巴緊緊抿著？"
+    },
+    {
+      "key": "scared",
+      "label": "害怕",
+      "stage": 1,
+      "focusFeature": "eyes",
+      "hintText": "再看看他的眼睛，是不是睜得圓圓的、眉毛高高抬起？"
+    },
+    {
+      "key": "surprised",
+      "label": "驚訝",
+      "stage": 2,
+      "focusFeature": "mouth",
+      "hintText": "再看看他的嘴巴和眼睛，嘴巴是不是張成圓形？"
+    },
+    {
+      "key": "disgusted",
+      "label": "厭惡",
+      "stage": 2,
+      "focusFeature": "eyebrows",
+      "hintText": "再看看他的眉頭，是不是皺起來、鼻子也擠在一起？"
+    },
+    {
+      "key": "anticipating",
+      "label": "期待",
+      "stage": 2,
+      "focusFeature": "eyes",
+      "hintText": "再看看他的眼睛，是不是亮晶晶的、身體微微往前傾？"
+    },
+    {
+      "key": "calm",
+      "label": "平靜",
+      "stage": 2,
+      "focusFeature": "eyes",
+      "hintText": "再看看他的眼睛，是不是微微放鬆、嘴角輕輕微笑？"
+    }
+  ]
+}

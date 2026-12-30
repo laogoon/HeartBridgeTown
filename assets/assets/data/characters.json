@@ -1,0 +1,112 @@
+{
+  "characters": [
+    {
+      "id": "fox",
+      "name": "小布",
+      "kind": "animal",
+      "emoji": "🦊",
+      "animal": "狐狸",
+      "colorHex": "#E8A87C",
+      "personality": "好奇、活潑",
+      "colorName": "暖橘",
+      "representativeEmotions": [
+        "happy",
+        "anticipating"
+      ],
+      "designNote": "主角，出現率最高"
+    },
+    {
+      "id": "rabbit",
+      "name": "咪咪",
+      "kind": "animal",
+      "emoji": "🐰",
+      "animal": "兔子",
+      "colorHex": "#9DC0D9",
+      "personality": "溫柔、敏感",
+      "colorName": "粉藍",
+      "representativeEmotions": [
+        "scared",
+        "calm"
+      ],
+      "designNote": "長耳朵可表達垂下/豎起"
+    },
+    {
+      "id": "bear",
+      "name": "嘟嘟",
+      "kind": "animal",
+      "emoji": "🐻",
+      "animal": "熊",
+      "colorHex": "#B89B82",
+      "personality": "憨厚、慢吞吞",
+      "colorName": "棕",
+      "representativeEmotions": [
+        "angry",
+        "sad"
+      ],
+      "designNote": "體型大但表情細膩，反差萌"
+    },
+    {
+      "id": "owl",
+      "name": "奇奇",
+      "kind": "animal",
+      "emoji": "🦉",
+      "animal": "貓頭鷹",
+      "colorHex": "#A69CC4",
+      "personality": "聰明、愛觀察",
+      "colorName": "紫",
+      "representativeEmotions": [
+        "surprised",
+        "disgusted"
+      ],
+      "designNote": "大眼睛利於表現眼神變化"
+    },
+    {
+      "id": "lele",
+      "name": "樂樂",
+      "emoji": "👦",
+      "kind": "human",
+      "animal": "-",
+      "personality": "熱愛探索、有話直說、喜歡拉大家一起玩",
+      "colorName": "鼠尾草綠",
+      "colorHex": "#8FB996",
+      "representativeEmotions": [],
+      "designNote": "約 5 歲小朋友；柔鼠尾草綠吊帶褲中性造型"
+    },
+    {
+      "id": "qingqing",
+      "name": "晴晴",
+      "emoji": "👧",
+      "kind": "human",
+      "animal": "-",
+      "personality": "細心溫和、觀察力強、需要一點時間慢慢熟悉新環境",
+      "colorName": "霧紫",
+      "colorHex": "#A69CC4",
+      "representativeEmotions": [],
+      "designNote": "約 4 歲小朋友；雙側低髮髻配霧紫髮夾"
+    },
+    {
+      "id": "ajie",
+      "name": "阿傑",
+      "emoji": "👨",
+      "kind": "human",
+      "animal": "-",
+      "personality": "沉穩有耐心、喜歡陪孩子煮飯與共讀繪本",
+      "colorName": "暖灰",
+      "colorHex": "#B89B82",
+      "representativeEmotions": [],
+      "designNote": "爸爸；細圓框眼鏡不遮眉眼（12.7 無障礙）"
+    },
+    {
+      "id": "yawen",
+      "name": "雅文",
+      "emoji": "👩‍🏫",
+      "kind": "human",
+      "animal": "-",
+      "personality": "親切開朗、語氣穩定、善於用清楚步驟引導孩子",
+      "colorName": "柔天藍",
+      "colorHex": "#7FA8C9",
+      "representativeEmotions": [],
+      "designNote": "老師；及肩自然黑髮配霧灰藍開襟外套"
+    }
+  ]
+}

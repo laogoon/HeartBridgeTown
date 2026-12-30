@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <!-- 占位圖：Phase 4 美術整合前，所有情境圖先用此圖過渡（設計文件 12.5 Art Batch 1） -->
+  <rect x="4" y="4" width="192" height="192" rx="24" fill="#FFFDF7" stroke="#E5DFD7" stroke-width="2"/>
+  <circle cx="100" cy="88" r="40" fill="#FAF7F2" stroke="#7FA8C9" stroke-width="3"/>
+  <circle cx="86" cy="80" r="5" fill="#3D3A36"/>
+  <circle cx="114" cy="80" r="5" fill="#3D3A36"/>
+  <path d="M84 100 Q100 112 116 100" fill="none" stroke="#3D3A36" stroke-width="3" stroke-linecap="round"/>
+  <text x="100" y="164" text-anchor="middle" font-size="16" fill="#3D3A36" font-family="sans-serif">placeholder</text>
+</svg>
